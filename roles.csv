@@ -1,0 +1,4 @@
+role,permission
+analyst,read_reports
+engineer,read_reports
+engineer,edit_servers

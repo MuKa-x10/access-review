@@ -1,4 +1,4 @@
-employee_id,name,status
-1,Avery,active
-2,Blake,terminated
-3,Casey,active
+employee_id,name,status,role
+1,Avery,active,analyst
+2,Blake,terminated,analyst
+3,Casey,active,engineer
