@@ -5,11 +5,14 @@ Python script that flags risky user accounts. A hands-on IAM project using sampl
 ## What it checks
 - **Departed employees:** accounts still enabled after the owner has left
 - **Orphaned accounts:** enabled accounts that match no employee
+- **Excess permissions:** access that the owner's role doesn't allow (least privilege)
 
 ## Files
-- `employees.csv`: sample HR list with each employee's status
-- `accounts.csv`: sample user accounts linked by employee ID
-- `review.py`: runs both checks
+- `employees.csv`: employees, their status and role
+- `accounts.csv`: user accounts linked by employee ID
+- `roles.csv`: permissions each role is allowed
+- `permissions.csv`: permissions each account has
+- `review.py`: runs all three checks
 
 ## Run it
     python3 review.py
@@ -17,12 +20,13 @@ Python script that flags risky user accounts. A hands-on IAM project using sampl
 ## Example output
     HIGH: disable blake (owner has left)
     HIGH: review temp1 (no matching employee)
+    MEDIUM: remove edit_servers from avery
 
 ## Why it matters
-Accounts that should be gone, or that nobody owns, give attackers a way in that may go unnoticed.
+Extra or leftover access gives attackers, or former staff, more ways to do damage.
 
 All data is made up.
 
 ## Next
-- Role-based permission checks
 - Separation of duties
+- Automated tests
