@@ -1,8 +1,11 @@
-# access-review
-Python tool that reviews user accounts and flags access that should be removed. A hands-on IAM project using sample data.
 # Access review
 
-Flags accounts that are still enabled after their owner has left.
+Python script that flags accounts still enabled after their owner has left. A hands-on IAM project using sample data.
+
+## Files
+- `employees.csv`: sample HR list with each employee's status
+- `accounts.csv`: sample user accounts linked by employee ID
+- `review.py`: flags accounts still enabled for terminated employees
 
 ## Run it
     python3 review.py
