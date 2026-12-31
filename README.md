@@ -17,6 +17,7 @@ Python script that flags risky user accounts. A hands-on IAM project using sampl
 
 ## Run it
     python3 review.py
+    python3 test_review.py
 
 ## Example output
     HIGH: disable blake (owner has left)
@@ -28,6 +29,3 @@ Python script that flags risky user accounts. A hands-on IAM project using sampl
 Extra or leftover access gives attackers, or former staff, more ways to do damage.
 
 All data is made up.
-
-## Next
-- Automated tests
