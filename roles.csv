@@ -2,3 +2,5 @@ role,permission
 analyst,read_reports
 engineer,read_reports
 engineer,edit_servers
+analyst,create_payment
+analyst,approve_payments

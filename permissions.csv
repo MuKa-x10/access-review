@@ -2,3 +2,5 @@ username,permission
 avery,read_reports
 avery,edit_servers
 casey,edit_servers
+avery,create_payment
+avery,approve_payments

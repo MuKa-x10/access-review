@@ -20,3 +20,11 @@ for row in read ("permissions.csv"):
     job = role.get(owner.get(row["username"]))
     if (job, row["permission"]) not in allowed:
         print(f"MEDIUM: remove {row['permission']} from {row['username']}")
+
+has = {}
+for row in read("permissions.csv"):
+    has.setdefault(row["username"], set()).add(row["permission"])
+
+for user, perms in has.items():
+    if {"create_payment", "approve_payments"} <= perms:
+        print(f"HIGH: {user} can both create and approve payments")
